@@ -1,0 +1,93 @@
+Privacy Policy for the App “Seasonista”
+
+Last updated: July 2025
+Responsible person: DI Denise Schindelböck
+Contact: denise.schindelboeck@gmail.com
+
+1. Introduction
+This Privacy Policy explains which personal data is collected, stored, and used by the “MatchMyTone” app (also referred to as “Seasonista”). Protecting your data is very important to me. Personal data is processed exclusively in accordance with the GDPR (EU), the CCPA/CPRA (USA/California), and CalOPPA (California Online Privacy Protection Act).
+
+2. Data Controller
+DI Denise Schindelböck
+Sole proprietor
+Carlbergergasse 105/4/58
+1230 Vienna, Austria
+Email: denise.schindelboeck@gmail.com
+
+3. Data Collected
+a) During registration and use:
+Email address
+First name
+Authentication via: Apple Sign-In, Google Sign-In, Facebook Login
+
+b) Device and usage data:
+Device type and operating system
+Usage behavior within the app (via Google Analytics & Firebase)
+Firebase Analytics processes pseudonymized usage data such as screen views, session duration, and technical device information to improve user experience.
+Crash reports (Firebase Crashlytics)
+Firebase Crashlytics processes pseudonymized data such as stack traces and device information to improve stability and performance.
+
+c) Camera and photo access:
+Access occurs locally on the device only.
+Images are not sent to servers (e.g., Firebase).
+
+d) Payment data:
+For in-app purchases through Apple or Google Play, their respective privacy policies apply. The app itself does not store payment information.
+
+4. Purpose of Data Processing
+To provide and improve the app’s services
+To analyze usage behavior (for example, to personalize advertising)
+To analyze errors and improve stability
+To verify email addresses
+To manage user profiles
+
+5. Legal Bases
+- GDPR (Art. 6):
+- Consent (Art. 6 (1) a)
+- Performance of a contract (Art. 6 (1) b)
+- Legitimate interest (Art. 6 (1) f)
+- CCPA/CPRA & CalOPPA:
+- Information about collection, use, and sharing of data
+Option to opt out of personalized advertising
+
+6. Disclosure to Third Parties
+Data is never sold. It is shared only with the following service providers for technical operation:
+- Firebase (Google LLC) – Authentication, database, analytics, crash reports
+- AdMob (Google LLC) – Display of personalized ads
+- Facebook Inc. – Login via Facebook
+- Apple Inc. – Apple Sign-In
+Processing by these providers follows their own privacy policies.
+Some providers (such as Google LLC, Facebook Inc., and Apple Inc.) are located in the USA. Data transfer is based on EU Standard Contractual Clauses (SCCs) pursuant to Art. 46 GDPR.
+
+7. Storage Location and Retention Period
+Data is stored in data centers within the European Union (Firebase EU region).
+Personal data is kept as long as your profile exists or until you delete your account.
+
+8. User Rights
+Under the GDPR, you have the right to:
+- Access your stored data
+- Correct inaccurate data
+- Request deletion of your data
+- Restrict processing
+- Object to processing
+- Data portability (manual export possible)
+- Delete profile: You can permanently delete your profile in the app under Settings → Delete Profile. All personal data will then be completely removed.
+Requests: Please contact me by email at denise.schindelboeck@gmail.com
+
+9. Tracking & Cookies
+Technologies used:
+Firebase Analytics
+Crashlytics
+AdMob (for personalized advertising)
+Tracking occurs only with your consent (via Consent Management). When you first launch the app, you will see a consent dialog allowing you to accept or reject analytics and ad cookies. You can change your consent at any time under Settings → Privacy.
+On iOS, a tracking permission prompt is also shown in accordance with Apple’s App Tracking Transparency Framework.
+
+10. Advertising and In-App Purchases
+AdMob: Advertisements are displayed in-app and may process pseudonymous IDs (e.g., to limit ad frequency).
+In-App Purchases: Billing is handled by Apple and Google; their respective policies apply.
+
+11. Children and Minors
+There is no age restriction. The app is not specifically directed at children under 13. If children use the app, parental consent is required. No personal data of minors is knowingly collected.
+
+12. Changes to this Privacy Policy
+This Privacy Policy may be updated at any time. Any changes will be communicated in-app or via email.
